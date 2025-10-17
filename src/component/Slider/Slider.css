@@ -1,0 +1,94 @@
+/* ImageSlider.css */
+.slider-container {
+  position: relative;
+  width: 100%;
+  max-width: 1600px;
+  /* Increase slider width */
+  max-height: 800px;
+  /* Set a maximum height */
+  margin: auto;
+  overflow: hidden;
+  border: 2px solid #ddd;
+  /* Optional: Border around slider */
+  border-radius: 8px;
+  /* Optional: Rounded corners */
+  margin-top: 20px;
+}
+
+.slider-image-container {
+  width: 100%;
+  height: 100%;
+  transition: opacity 0.5s ease-in-out;
+  /* Smooth transition for image fading */
+}
+
+.slider-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* Ensure the image covers the container */
+  display: block;
+}
+
+.fade-in {
+  opacity: 1;
+}
+
+.fade-out {
+  opacity: 0;
+}
+
+.prev-button,
+.next-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  z-index: 10;
+  font-size: 24px;
+  /* Increase button size */
+  border-radius: 50%;
+  /* Rounded buttons */
+}
+
+.prev-button {
+  left: 10px;
+}
+
+.next-button {
+  right: 10px;
+}
+
+/* Responsive styling */
+@media (max-width: 768px) {
+  .slider-container {
+    max-width: 90%;
+    max-height: 400px;
+    margin-top: 5px;
+    /* Adjust height for smaller screens */
+  }
+
+  .prev-button,
+  .next-button {
+    padding: 8px;
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .slider-container {
+    max-width: 100%;
+    max-height: 300px;
+    /* Adjust height for smaller screens */
+  }
+
+  .prev-button,
+  .next-button {
+    padding: 6px;
+    font-size: 18px;
+  }
+}

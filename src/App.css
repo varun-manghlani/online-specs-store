@@ -1,0 +1,9 @@
+body {
+  background-color: #F8F8F8;
+  padding-top: 120px;
+}
+
+.slider-container {
+  margin-top: 120px;
+  /* Adjust this value based on your navbar height */
+}
